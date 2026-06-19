@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Login - ALEX CHEN</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-primary-fixed": "#001b3c",
+                        "inverse-surface": "#233144",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#adc7f7",
+                        "surface-tint": "#455f88",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-variant": "#d5e3fd",
+                        "surface": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#003d37",
+                        "surface-container-low": "#eff4ff",
+                        "primary": "#002045",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#89f5e7",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#74777f",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#3cafa2",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ccdbf4",
+                        "surface-container-high": "#dde9ff",
+                        "on-tertiary-fixed": "#00201d",
+                        "inverse-primary": "#adc7f7",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "background": "#f8f9ff",
+                        "tertiary": "#002522",
+                        "secondary": "#4b41e1",
+                        "secondary-fixed": "#e2dfff",
+                        "surface-container": "#e6eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#0d1c2f",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#645efb",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "outline-variant": "#c4c6cf",
+                        "on-background": "#0d1c2f",
+                        "primary-container": "#1a365d",
+                        "on-surface-variant": "#43474e",
+                        "surface-container-highest": "#d5e3fd",
+                        "on-secondary-fixed": "#0f0069"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Ambient shadows as per guidance */
+        .ambient-shadow-level-2 {
+            box-shadow: 0px 10px 25px -5px rgba(51, 65, 85, 0.1), 0px 8px 10px -6px rgba(51, 65, 85, 0.1);
+        }
+        
+        /* Typography imports for Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    </style>
+</head>
+<body class="bg-gradient-to-br from-surface to-surface-container-high min-h-screen flex items-center justify-center p-margin-mobile md:p-margin-desktop text-on-surface antialiased overflow-hidden">
+<!-- Decorative ambient background blobs -->
+<div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-secondary-fixed opacity-30 blur-3xl"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-primary-fixed opacity-30 blur-3xl"></div>
+</div>
+<!-- Login Card Container -->
+<div class="w-full max-w-[440px] bg-surface-container-lowest rounded-xl ambient-shadow-level-2 border border-outline-variant/20 overflow-hidden relative z-10 transition-transform duration-500 ease-out hover:-translate-y-1">
+<!-- Top accent line -->
+<div class="h-1 w-full bg-secondary"></div>
+<div class="p-8 md:p-10">
+<!-- Brand / Header -->
+<div class="text-center mb-10">
+<h1 class="font-display text-display text-primary tracking-tight mb-2">ALEX CHEN</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Admin Portal</p>
+</div>
+<!-- Login Form -->
+<form action="#" class="space-y-6" method="POST">
+<!-- ID / Email Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">ID / Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="person">person</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline/70 focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all duration-200" id="email" name="email" placeholder="admin@example.com" required="" type="text"/>
+</div>
+</div>
+<!-- Password Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="password">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="lock">lock</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline/70 focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all duration-200" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<!-- Secondary Actions -->
+<div class="flex items-center justify-between pt-2">
+<div class="flex items-center">
+<input class="w-4 h-4 rounded border-outline-variant text-secondary focus:ring-secondary bg-surface" id="remember" type="checkbox"/>
+<label class="ml-2 font-label-md text-label-md text-on-surface-variant cursor-pointer" for="remember">Remember me</label>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors duration-200 relative group" href="#">
+                        Forgot Password?
+                        <span class="absolute -bottom-0.5 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
+</a>
+</div>
+<!-- Submit Button -->
+<div class="pt-4">
+<button class="w-full flex items-center justify-center py-3 px-4 bg-secondary text-on-secondary font-label-md text-label-md rounded-lg transition-all duration-300 hover:bg-primary hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary" type="submit">
+<span class="mr-2">Login</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Subtle Footer inside card -->
+<div class="bg-surface-container py-4 text-center border-t border-outline-variant/10">
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="lock_person">lock_person</span>
+                Secure Access Only
+            </p>
+</div>
+</div>
+</body></html>

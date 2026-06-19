@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Featured Projects - Alex Chen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-primary-fixed": "#001b3c",
+                        "inverse-surface": "#233144",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#adc7f7",
+                        "surface-tint": "#455f88",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-variant": "#d5e3fd",
+                        "surface": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#003d37",
+                        "surface-container-low": "#eff4ff",
+                        "primary": "#002045",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#89f5e7",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#74777f",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#3cafa2",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ccdbf4",
+                        "surface-container-high": "#dde9ff",
+                        "on-tertiary-fixed": "#00201d",
+                        "inverse-primary": "#adc7f7",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "background": "#f8f9ff",
+                        "tertiary": "#002522",
+                        "secondary": "#4b41e1",
+                        "secondary-fixed": "#e2dfff",
+                        "surface-container": "#e6eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#0d1c2f",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#645efb",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "outline-variant": "#c4c6cf",
+                        "on-background": "#0d1c2f",
+                        "primary-container": "#1a365d",
+                        "on-surface-variant": "#43474e",
+                        "surface-container-highest": "#d5e3fd",
+                        "on-secondary-fixed": "#0f0069"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .project-card:hover .project-image {
+            transform: scale(1.05);
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 10px 25px -5px rgba(51, 65, 85, 0.1), 0px 8px 10px -6px rgba(51, 65, 85, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md font-label-md text-label-md docked full-width top-0 sticky border-b border-outline-variant/30 shadow-sm transition-all duration-200 ease-in-out z-50">
+<div class="flex justify-between items-center h-16 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface dark:text-surface-bright">ALEX CHEN</div>
+<nav class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">About</a>
+<a class="text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary pb-1 hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Projects</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center space-x-4">
+<span class="text-on-surface-variant cursor-pointer hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300">Admin</span>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-lg font-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-colors shadow-[0_1px_3px_rgba(51,65,85,0.1)] hover:shadow-[0_10px_25px_-5px_rgba(51,65,85,0.1),0_8px_10px_-6px_rgba(51,65,85,0.1)]">Hire Me</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-[80px] md:py-[120px]">
+<!-- Header Section -->
+<div class="mb-[64px]">
+<h1 class="font-display text-display text-primary mb-4">Featured Projects</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A curated selection of recent work, focusing on high-impact digital experiences and measurable business outcomes.</p>
+</div>
+<!-- Bento Grid / Project Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter">
+<!-- Card 1 (Large/Featured) -->
+<div class="project-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_1px_3px_rgba(51,65,85,0.1)] lg:col-span-8 group relative flex flex-col border border-outline-variant/20">
+<div class="absolute top-4 left-4 z-10 flex space-x-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-sm backdrop-blur-md">Award Winner</span>
+</div>
+<div class="h-64 md:h-80 w-full overflow-hidden relative bg-surface-variant">
+<img class="project-image w-full h-full object-cover transition-transform duration-500" data-alt="A sophisticated, high-fidelity UI mockup of an eco-friendly mobile application. The design features a modern light-mode aesthetic with crisp white backgrounds, subtle slate shadows, and vibrant emerald green accents representing sustainability. The layout is minimalist, emphasizing heavy whitespace and clean typography. The image is rendered with photorealistic lighting, suggesting a premium digital product displayed on a sleek glass screen. Mood is professional, clean, and forward-thinking." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuEwQk67ouBtBIS_J2TlUQqyoZtmhbvMUCv3Fl5DnFFMjWMtRvpmeIUf_GTXLVXEdLOgPbNyUcMFo21BphJoQxycq86ar40G6gY2h-xWMUlQbJpaeGd2wfLMvMEg3p30AH1-PaGf0PTl1oEKv5XcwrBU8RSyb7ohxQUGV1Dnaetsg5Y7o2pGDmWerIXowEoFJ5j3peEuJCZDR5VwQW5Be8PBHHVM63vWuSPu0FmEDAHswjCd-bbPbBtoSIGw4iZZtAV1aCwZTLkIc"/>
+</div>
+<div class="p-6 md:p-8 flex-grow flex flex-col justify-between">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2 group-hover:text-secondary transition-colors">Eco-App Redesign</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4"><strong class="font-label-md text-label-md text-on-surface">Problem:</strong> Low retention on checkout during sustainability pledges.</p>
+<p class="font-label-md text-label-md text-tertiary-container bg-tertiary-fixed-dim/20 inline-block px-3 py-1 rounded-full mb-6"><span class="material-symbols-outlined align-middle text-[16px] mr-1">trending_up</span>Conversion +25%</p>
+</div>
+<div class="flex flex-wrap gap-2 items-center justify-between mt-auto">
+<div class="flex gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">React Native</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Node.js</span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-container transition-colors inline-flex items-center group/link" href="#">View Detail <span class="material-symbols-outlined ml-1 group-hover/link:translate-x-1 transition-transform">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="project-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_1px_3px_rgba(51,65,85,0.1)] lg:col-span-4 group relative flex flex-col border border-outline-variant/20">
+<div class="h-48 w-full overflow-hidden relative bg-surface-variant">
+<img class="project-image w-full h-full object-cover transition-transform duration-500" data-alt="A sleek dashboard interface for a financial technology platform. The design utilizes a modern light-mode palette with stark whites, deep slate text, and sharp indigo data visualizations (charts and graphs). The layout is structured in a bento grid format with soft ambient shadows creating depth between cards. High-key lighting emphasizes the premium, analytical nature of the tool. The overall mood is authoritative, precise, and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLf0HHs2XDpNKqiXyWbPRhEs7GOlYAJy0oDJqWlI4VQY_9pytG4qJH1MITE-X76QDpX1MwbQiMnMY1mDjrn-0zCQtOYO68oAxxZPLVE-HtDyBJvox-zFCxTHuJB8QHbxDgJrbLNx8empZFpJ55TvMh_oy4E5Frfye9kYyteMvjhVbWemlfAvu4eCHKQYqg30O8mpp1JA6ECxc1v_Y-1i-M21NsRjCcj_wjdFVBKsnVvXkdR5r6tt-zfidG6oGLY6I-9MekSrfoFtE"/>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2 group-hover:text-secondary transition-colors">FinTech Dashboard</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4"><strong class="font-label-md text-label-md text-on-surface">Problem:</strong> Complex data visualization causing user fatigue.</p>
+<p class="font-label-md text-label-md text-tertiary-container bg-tertiary-fixed-dim/20 inline-block px-3 py-1 rounded-full mb-6"><span class="material-symbols-outlined align-middle text-[16px] mr-1">timer</span>Task Time -40%</p>
+</div>
+<div class="flex flex-wrap gap-2 items-center justify-between mt-auto">
+<div class="flex gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Vue.js</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">D3.js</span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-container transition-colors inline-flex items-center group/link" href="#">View Detail <span class="material-symbols-outlined ml-1 group-hover/link:translate-x-1 transition-transform">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="project-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_1px_3px_rgba(51,65,85,0.1)] lg:col-span-6 group relative flex flex-col border border-outline-variant/20">
+<div class="h-64 w-full overflow-hidden relative bg-surface-variant">
+<img class="project-image w-full h-full object-cover transition-transform duration-500" data-alt="A high-end e-commerce mobile web experience for a luxury fashion brand. The aesthetic is extremely minimalist, dominated by expansive whitespace, elegant serif typography contrasting with clean sans-serif UI elements. The color palette is monochromatic with stark blacks, pure whites, and subtle cool slate greys. The imagery within the interface suggests high fashion photography. The mood is sophisticated, exclusive, and refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5zBk__7Ko0zqtpcCPPJjccq7VCzbfkFhhYianWsBIyVhAWgMtip2c4p-3xSkc22ThMEiagxcHlpTNRAV42doJw6OaYEH_ErD_BggyuHwg-3VKMNX8RU1kDDuFBXhQpgi_2HxuHHfcbpgQmQ2bPn-oXTUPLojkbKHXEmeQ16Ar-PQ7U3BHo18fJL-YRGQd6kpc_D9etiQoWqnn8a7xdcTHSDrJRkdzAnhWJua6q6ckysGETcjloOGPAByjv43RMQrWOL10RrY8Nvw"/>
+</div>
+<div class="p-6 md:p-8 flex-grow flex flex-col justify-between">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2 group-hover:text-secondary transition-colors">Luxe E-Commerce</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4"><strong class="font-label-md text-label-md text-on-surface">Problem:</strong> High cart abandonment rate on mobile devices.</p>
+<p class="font-label-md text-label-md text-tertiary-container bg-tertiary-fixed-dim/20 inline-block px-3 py-1 rounded-full mb-6"><span class="material-symbols-outlined align-middle text-[16px] mr-1">shopping_cart_checkout</span>Sales +15%</p>
+</div>
+<div class="flex flex-wrap gap-2 items-center justify-between mt-auto">
+<div class="flex gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Next.js</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Shopify</span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-container transition-colors inline-flex items-center group/link" href="#">View Detail <span class="material-symbols-outlined ml-1 group-hover/link:translate-x-1 transition-transform">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="project-card bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_1px_3px_rgba(51,65,85,0.1)] lg:col-span-6 group relative flex flex-col border border-outline-variant/20">
+<div class="absolute top-4 left-4 z-10 flex space-x-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-sm backdrop-blur-md">Award Winner</span>
+</div>
+<div class="h-64 w-full overflow-hidden relative bg-surface-variant">
+<img class="project-image w-full h-full object-cover transition-transform duration-500" data-alt="A dark-mode administrative tool interface focusing on server management and infrastructure. The design uses a deep indigo and dark slate palette, accented by bright neon teal and purple status indicators. The layout is dense but highly structured, featuring complex data tables and system health graphs. The lighting is low-key, evoking a high-tech command center environment. The mood is powerful, secure, and advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPuq7lUuYiJ_9kW5Qc6gyQOIoPDFleebBdiLeCsZZXu5__thqKdYNVJkLGrMf59JK9Ds_ciWC4CTj-LIIujz0E1X6RpZ5hh4IMCZi_ZLkHfUQ2pz1_22EcljEoTjKasLnetqTbCF73n3sgwa_QCnHzbkQRPJpXh5vXnJyafpVZtsvgdcGqweo_o3Epxx5IiApkKVgjtsrxuspm5XMYirRHg-uvCpQqa8oT9aalWqqzxNT_IR_yApzNEoHyEO88aUtawpIw3HyDzLY"/>
+</div>
+<div class="p-6 md:p-8 flex-grow flex flex-col justify-between">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2 group-hover:text-secondary transition-colors">Admin Console Refactor</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4"><strong class="font-label-md text-label-md text-on-surface">Problem:</strong> Legacy system causing high error rates in config.</p>
+<p class="font-label-md text-label-md text-tertiary-container bg-tertiary-fixed-dim/20 inline-block px-3 py-1 rounded-full mb-6"><span class="material-symbols-outlined align-middle text-[16px] mr-1">bug_report</span>Errors -60%</p>
+</div>
+<div class="flex flex-wrap gap-2 items-center justify-between mt-auto">
+<div class="flex gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Angular</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">TypeScript</span>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-secondary-container transition-colors inline-flex items-center group/link" href="#">View Detail <span class="material-symbols-outlined ml-1 group-hover/link:translate-x-1 transition-transform">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-dim text-on-surface-variant dark:text-outline-variant font-label-sm text-label-sm w-full py-12 border-t border-outline-variant/20 opacity-80 hover:opacity-100 transition-opacity duration-300">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="font-headline-md text-headline-md text-primary">ALEX CHEN</div>
+<div>© 2024 Alex Chen Portfolio. All rights reserved.</div>
+<div class="flex space-x-6">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Eco-App Redesign - Project Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-primary-fixed": "#001b3c",
+                        "inverse-surface": "#233144",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#adc7f7",
+                        "surface-tint": "#455f88",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-variant": "#d5e3fd",
+                        "surface": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#003d37",
+                        "surface-container-low": "#eff4ff",
+                        "primary": "#002045",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#89f5e7",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#74777f",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#3cafa2",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ccdbf4",
+                        "surface-container-high": "#dde9ff",
+                        "on-tertiary-fixed": "#00201d",
+                        "inverse-primary": "#adc7f7",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "background": "#f8f9ff",
+                        "tertiary": "#002522",
+                        "secondary": "#4b41e1",
+                        "secondary-fixed": "#e2dfff",
+                        "surface-container": "#e6eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#0d1c2f",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#645efb",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "outline-variant": "#c4c6cf",
+                        "on-background": "#0d1c2f",
+                        "primary-container": "#1a365d",
+                        "on-surface-variant": "#43474e",
+                        "surface-container-highest": "#d5e3fd",
+                        "on-secondary-fixed": "#0f0069"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md text-primary dark:text-primary-fixed font-label-md text-label-md docked full-width top-0 sticky border-b border-outline-variant/30 shadow-sm transition-all duration-200 ease-in-out z-50">
+<div class="flex justify-between items-center h-16 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface dark:text-surface-bright">ALEX CHEN</div>
+<nav class="hidden md:flex gap-6">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">About</a>
+<a class="text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary pb-1 hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Projects</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-300" href="#">Contact</a>
+</nav>
+<div class="hidden md:flex gap-4 items-center">
+<button class="text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors">Admin</button>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-lg font-label-md text-label-md hover:bg-secondary-container transition-colors shadow-sm">Hire Me</button>
+</div>
+<!-- Mobile Menu Button (Placeholder) -->
+<button class="md:hidden text-on-surface"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[512px] min-h-[400px] bg-surface-container-low flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center" data-alt="A sweeping, cinematic high-resolution shot of a modern smartphone displaying a beautifully minimal eco-friendly application interface. The phone rests on a pristine, light grey slate surface. Soft, natural sunlight filters through nearby foliage, casting delicate, dappled shadows across the scene. The color palette is predominantly cool, crisp whites and soft slates, punctuated by vibrant, organic greens from the app UI. The mood is sophisticated, optimistic, and highly professional, reflecting a premium design studio aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeB2bxFg_TongJLhuVSGCeIJvSd7PxultpToANIge2bSEnP87rr5wW1eSGAjXr4PBjW31Ri6wO7wGikRLGTALuRpmchnGkx5mN5PdA7cR3ItPhqHpQJ--IOIn7TxZi3Uq9f-4SkGFS9ne7AWtZ7tJ4SvFDtqTyovPANom_nTsroKs34T9Lsnccn_wjmbdoYEIsZu9vatWm3O_IX5ueg9UoP05Fv4glmDfG2bnxBB_M0UFuZt6WGJ23Q0Dz_m7JqnHDwWkrwKMBzYw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-12">
+<a class="inline-flex items-center text-secondary hover:text-secondary-container transition-colors mb-6 font-label-md text-label-md group" href="#">
+<span class="material-symbols-outlined mr-2 group-hover:-translate-x-1 transition-transform">arrow_back</span>
+                    Back to Projects
+                </a>
+<h1 class="font-display text-display text-on-background mb-4">Eco-App Redesign</h1>
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-outline mr-2 text-[20px]">calendar_month</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Duration</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">6 Months</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-outline mr-2 text-[20px]">person</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Role</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Lead Designer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Content Column -->
+<div class="lg:col-span-8 space-y-16">
+<!-- The Problem -->
+<div class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">The Problem</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            The original eco-tracking application suffered from a high drop-off rate during user onboarding and a convoluted navigation structure that buried key features. Users struggled to understand their environmental impact metrics due to dense data visualization and a lack of clear, actionable insights. The visual design felt outdated and didn't align with the modern, progressive values of the target demographic.
+                        </p>
+</div>
+<!-- Solution Process -->
+<div class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Solution Process</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mb-8">
+                            We initiated the redesign with a comprehensive UX audit and user interviews to identify specific pain points. The process moved through wireframing, rapid prototyping, and multiple rounds of user testing before finalizing the high-fidelity UI.
+                        </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container rounded-xl p-8 hover:-translate-y-1 transition-transform duration-300 shadow-[0px_1px_3px_rgba(51,65,85,0.1)]">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Restructured Architecture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Simplified the navigation into a bottom tab bar, prioritizing daily logging and personal dashboard access.</p>
+</div>
+<div class="bg-surface-container rounded-xl p-8 hover:-translate-y-1 transition-transform duration-300 shadow-[0px_1px_3px_rgba(51,65,85,0.1)]">
+<div class="w-12 h-12 bg-tertiary-container text-on-tertiary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">insights</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Clear Data Viz</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Replaced complex charts with intuitive, glanceable infographics that clearly communicate daily impact.</p>
+</div>
+</div>
+</div>
+<!-- Results -->
+<div class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Results</h2>
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl p-8">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center sm:text-left">
+<div>
+<p class="font-display text-display text-secondary mb-2">45%</p>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Increase in Retention</p>
+</div>
+<div>
+<p class="font-display text-display text-secondary mb-2">2x</p>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Daily Log Entries</p>
+</div>
+<div>
+<p class="font-display text-display text-secondary mb-2">4.8</p>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">App Store Rating</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Image Grid -->
+<div class="grid grid-cols-2 gap-4 pt-8">
+<div class="h-64 rounded-xl overflow-hidden bg-surface-variant relative group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up, high-fidelity rendering of a clean, minimalist mobile application dashboard showing environmental impact metrics. The UI features soft rounded corners, crisp sans-serif typography, and subtle teal and indigo accents against a stark white background. The lighting is studio quality, creating a premium, modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS44UDVUtRYCX6yzERtJ1XWeOGHeQIUjn_TAK2SajRw1YWarNYaWzHiZlfP4yRxluSJLzDRF32j6Nk9OyjIQOKo2YvQ0Iwa8yhIeewaGhgLjw84E30x0z90R9_iHVmnZf9pzqZ2FP-3yrVhls1hKynrNMc9-UGJ9UJ6fqer0-5FSU9wROAc5L-Ju_sAedr5oSN0OC_oFEqFQ3XQKxfk4qx1B4begza44n7ZMJ1UI6bIF-ZEGpPqq-vywUVr--N8kStH2FhxiDMgvg"/>
+</div>
+<div class="h-64 rounded-xl overflow-hidden bg-surface-variant relative group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A flat-lay perspective of several mobile screens arranged artfully on a light slate background, showcasing different stages of a user onboarding flow for a sustainability app. The screens exhibit modern UI patterns, ample whitespace, and high-contrast typography. Soft, diffuse lighting enhances the professional, minimalist presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAezaZD1YX-lcvyNkdzEiAUWvBQE4kv97nKp21KeAprorwcholrcOr3rx07sHAGUDRDrcRsYX6l-etU12qV3JPqAA2K3d65gLmthmwRk4qd5G6Pyv8cCy1O_WLWNadziLxGJjHSD7l8MC3O0iOn6xQ1HwmvOabk5ONW7SLmjFMogWFFtZhz29tzg9P7Mrcd5AF8nwN4UMhBiIYLkb2UrfREglUwwN_zMUODJ4j7MRl2TUf_W_8pyBYCql7SOxCbULkcABcDYaLWK7E"/>
+</div>
+</div>
+</div>
+<!-- Sidebar / Meta -->
+<div class="lg:col-span-4 mt-12 lg:mt-0">
+<div class="sticky top-24 space-y-8 bg-surface-container-lowest p-8 rounded-xl shadow-[0px_10px_25px_-5px_rgba(51,65,85,0.05),0px_8px_10px_-6px_rgba(51,65,85,0.05)] border border-surface-container-high">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Technologies</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-variant text-on-surface rounded-full font-label-sm text-label-sm">React Native</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface rounded-full font-label-sm text-label-sm">Tailwind CSS</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface rounded-full font-label-sm text-label-sm">Framer Motion</span>
+<span class="px-3 py-1 bg-surface-variant text-on-surface rounded-full font-label-sm text-label-sm">Figma</span>
+</div>
+</div>
+<div class="w-full h-[1px] bg-outline-variant/30"></div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Links</h3>
+<div class="flex flex-col gap-3">
+<a class="inline-flex items-center justify-center w-full px-4 py-3 bg-secondary text-on-secondary rounded-lg font-label-md text-label-md hover:bg-secondary-container transition-colors shadow-sm hover:shadow-md hover:-translate-y-[1px]" href="#">
+<span class="material-symbols-outlined mr-2 text-[20px]">open_in_new</span>
+                                    Live Demo
+                                </a>
+<a class="inline-flex items-center justify-center w-full px-4 py-3 bg-transparent border border-outline-variant text-on-surface rounded-lg font-label-md text-label-md hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined mr-2 text-[20px]">code</span>
+                                    GitHub Repository
+                                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-dim text-on-surface-variant dark:text-outline-variant font-label-sm text-label-sm w-full py-12 border-t border-outline-variant/20 opacity-80 hover:opacity-100 mt-auto">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center">
+<div class="font-headline-md text-headline-md text-primary mb-4 md:mb-0 text-primary dark:text-inverse-primary hover:text-secondary transition-colors">
+                ALEX CHEN
+            </div>
+<div class="text-on-surface-variant mb-4 md:mb-0">
+                © 2024 Alex Chen Portfolio. All rights reserved.
+            </div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+</body></html>

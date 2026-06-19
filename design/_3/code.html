@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - Manage Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-primary-fixed": "#001b3c",
+                        "inverse-surface": "#233144",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-container": "#86a0cd",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#adc7f7",
+                        "surface-tint": "#455f88",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-variant": "#d5e3fd",
+                        "surface": "#f8f9ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#003d37",
+                        "surface-container-low": "#eff4ff",
+                        "primary": "#002045",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#89f5e7",
+                        "surface-bright": "#f8f9ff",
+                        "outline": "#74777f",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#3cafa2",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ccdbf4",
+                        "surface-container-high": "#dde9ff",
+                        "on-tertiary-fixed": "#00201d",
+                        "inverse-primary": "#adc7f7",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "background": "#f8f9ff",
+                        "tertiary": "#002522",
+                        "secondary": "#4b41e1",
+                        "secondary-fixed": "#e2dfff",
+                        "surface-container": "#e6eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#0d1c2f",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#645efb",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "outline-variant": "#c4c6cf",
+                        "on-background": "#0d1c2f",
+                        "primary-container": "#1a365d",
+                        "on-surface-variant": "#43474e",
+                        "surface-container-highest": "#d5e3fd",
+                        "on-secondary-fixed": "#0f0069"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "label-md": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar Component -->
+<nav class="bg-surface-container dark:bg-surface-container-low h-screen w-64 fixed left-0 top-0 shadow-md flex flex-col h-full p-4 space-y-2 border-r border-surface-container-high dark:border-surface-container-lowest z-50">
+<!-- Header -->
+<div class="mb-8 mt-4 px-4 flex items-center space-x-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="A small, professional avatar image for an admin panel. High quality, minimalist lighting, modern aesthetic. The subject is a polished professional, perhaps an abstract icon representing management, rendered in clean, high-end 3D or crisp vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGtAfUDX7M9WUKRpKUpaatNTzpQQfskrFjcNGIja8XSTAXe1pLtn2FpckTQ2SyqB-AsQ_BwDpJ-qT0gAjjUL0bI2CJ6F2c8LRguzrFsz8HyRM_ZuaFORApQz0MqwcBnVfnKEP3CttAF8augLuA0wySUHfYheyLIWA1LTmed-sfSaAmHsKHzGRPu5xrZ3jA4Q0vMSVTUfEkmE4zb8xp6NuXAdvMecSP1gNglY--3sxkWlAvEQ7k9aJaogAHJr07ue9tuFa6nTsUb04"/>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface">Admin Panel</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Portfolio Manager</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex-grow space-y-1">
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant dark:hover:bg-inverse-surface transition-all scale-95 active:scale-100 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant dark:hover:bg-inverse-surface transition-all scale-95 active:scale-100 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span>Career</span>
+</a>
+<!-- Active State: Projects -->
+<a class="flex items-center space-x-3 px-4 py-3 bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-lg font-bold font-label-md text-label-md scale-95 active:scale-100 transition-transform shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="folder_special">folder_special</span>
+<span>Projects</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant dark:hover:bg-inverse-surface transition-all scale-95 active:scale-100 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<!-- CTA -->
+<div class="mt-4 mb-4">
+<button class="w-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-md text-label-md py-3 rounded-lg transition-colors shadow-sm flex justify-center items-center space-x-2">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>New Project</span>
+</button>
+</div>
+<!-- Footer Links -->
+<div class="mt-auto pt-4 border-t border-outline-variant/20">
+<a class="flex items-center space-x-3 px-4 py-3 rounded-lg font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant dark:hover:bg-inverse-surface transition-all scale-95 active:scale-100 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Sign Out</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 p-margin-desktop bg-surface min-h-screen">
+<!-- Header Section -->
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-2">Manage Projects</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Review, update, and publish your portfolio items.</p>
+</div>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-3 rounded-lg shadow-[0px_1px_3px_rgba(51,65,85,0.1)] hover:-translate-y-0.5 hover:shadow-[0px_10px_25px_-5px_rgba(51,65,85,0.1)] transition-all duration-300 flex items-center space-x-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span>Add New Project</span>
+</button>
+</div>
+<!-- Main Layout Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-gutter">
+<!-- List/Table View (Spans 2 columns) -->
+<div class="xl:col-span-2 bg-surface-container-lowest rounded-xl shadow-[0px_1px_3px_rgba(51,65,85,0.1)] border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="px-6 py-4 border-b border-outline-variant/30 bg-surface/50 flex justify-between items-center">
+<h3 class="font-label-md text-label-md text-on-surface font-semibold uppercase tracking-wider">Project Inventory</h3>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-outline">filter_list</span>
+<span class="font-label-sm text-label-sm text-outline">Filter</span>
+</div>
+</div>
+<div class="flex-1 overflow-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="py-3 px-6 font-label-sm text-label-sm text-on-surface-variant border-b border-outline-variant/30">Title</th>
+<th class="py-3 px-6 font-label-sm text-label-sm text-on-surface-variant border-b border-outline-variant/30 hidden md:table-cell">Date</th>
+<th class="py-3 px-6 font-label-sm text-label-sm text-on-surface-variant border-b border-outline-variant/30">Status</th>
+<th class="py-3 px-6 font-label-sm text-label-sm text-on-surface-variant border-b border-outline-variant/30 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface divide-y divide-outline-variant/20">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-variant/30 transition-colors cursor-pointer group">
+<td class="py-4 px-6">
+<div class="font-semibold text-primary">Fintech Redesign</div>
+<div class="font-label-sm text-label-sm text-outline mt-1 hidden md:block">Mobile App UI/UX</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant hidden md:table-cell">Oct 12, 2023</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/10 text-tertiary-container border border-tertiary-container/20">
+                                        Published
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right space-x-2">
+<button class="text-outline hover:text-secondary transition-colors"><span class="material-symbols-outlined text-sm">edit</span></button>
+<button class="text-outline hover:text-error transition-colors"><span class="material-symbols-outlined text-sm">delete</span></button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-variant/30 transition-colors cursor-pointer group bg-surface-container-low/20">
+<td class="py-4 px-6">
+<div class="font-semibold text-primary">Healthcare Portal</div>
+<div class="font-label-sm text-label-sm text-outline mt-1 hidden md:block">Web Dashboard</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant hidden md:table-cell">Nov 05, 2023</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-tint/10 text-surface-tint border border-surface-tint/20">
+                                        Draft
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right space-x-2">
+<button class="text-secondary transition-colors"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">edit</span></button>
+<button class="text-outline hover:text-error transition-colors"><span class="material-symbols-outlined text-sm">delete</span></button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-variant/30 transition-colors cursor-pointer group">
+<td class="py-4 px-6">
+<div class="font-semibold text-primary">E-commerce Branding</div>
+<div class="font-label-sm text-label-sm text-outline mt-1 hidden md:block">Identity Design</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant hidden md:table-cell">Dec 20, 2023</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/10 text-tertiary-container border border-tertiary-container/20">
+                                        Published
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right space-x-2">
+<button class="text-outline hover:text-secondary transition-colors"><span class="material-symbols-outlined text-sm">edit</span></button>
+<button class="text-outline hover:text-error transition-colors"><span class="material-symbols-outlined text-sm">delete</span></button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-variant/30 transition-colors cursor-pointer group">
+<td class="py-4 px-6">
+<div class="font-semibold text-primary">AI Analytics Tool</div>
+<div class="font-label-sm text-label-sm text-outline mt-1 hidden md:block">SaaS Interface</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant hidden md:table-cell">Jan 15, 2024</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-error/10 text-error border border-error/20">
+                                        Archived
+                                    </span>
+</td>
+<td class="py-4 px-6 text-right space-x-2">
+<button class="text-outline hover:text-secondary transition-colors"><span class="material-symbols-outlined text-sm">edit</span></button>
+<button class="text-outline hover:text-error transition-colors"><span class="material-symbols-outlined text-sm">delete</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 border-t border-outline-variant/30 bg-surface/50 flex justify-between items-center text-outline font-label-sm text-label-sm">
+<span>Showing 1-4 of 12 projects</span>
+<div class="flex space-x-4">
+<button class="hover:text-primary transition-colors flex items-center"><span class="material-symbols-outlined text-sm mr-1">chevron_left</span> Prev</button>
+<button class="hover:text-primary transition-colors flex items-center">Next <span class="material-symbols-outlined text-sm ml-1">chevron_right</span></button>
+</div>
+</div>
+</div>
+<!-- Edit Form (Side Panel) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_10px_25px_-5px_rgba(51,65,85,0.1)] border border-secondary/20 flex flex-col relative overflow-hidden">
+<!-- Decorative top accent -->
+<div class="h-1 bg-secondary w-full absolute top-0 left-0"></div>
+<div class="px-6 py-5 border-b border-outline-variant/30 flex justify-between items-center bg-surface/30">
+<h3 class="font-headline-md text-headline-md text-primary text-lg">Edit Project</h3>
+<button class="text-outline hover:text-error transition-colors"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="p-6 flex-1 overflow-y-auto space-y-6">
+<!-- Image Upload -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2">Project Thumbnail</label>
+<div class="border-2 border-dashed border-outline-variant/50 rounded-lg h-40 flex flex-col items-center justify-center bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer group relative overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Abstract blurry background representing a digital interface or placeholder for a project thumbnail. High-key lighting, soft modern gradients in muted blue and slate tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDulfGieD0hofGDoPLAGLXzYWOjUogKjhtFwqri6pXvy57nq7_P9wBsFdEaC3sWpguo3_qhFWtLhcmDI7U-Cl3lgoOIxIqeVICSCafEpG4RLmUuecC9Uf9x2WG_wGPS1QT_7S385OXT9ZktMuyC8Z8eaA9ZSwAQlSQDiPIE_rgKZ4I5MS52vBUdJBXQp9aNIzfy6WwaQlA_Ct9359Nall7ouUUPkA3aUNdS3m3qn1Nc7rZ2x9ieE9TE8h0d9LwBF7wgawU-RWBZ59s"/>
+</div>
+<div class="z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-3xl text-outline mb-2 group-hover:text-secondary transition-colors" style="font-variation-settings: 'FILL' 1;">add_photo_alternate</span>
+<span class="font-label-sm text-label-sm text-outline group-hover:text-primary transition-colors">Drag &amp; drop or click to upload</span>
+</div>
+</div>
+</div>
+<!-- Title -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Project Title</label>
+<input class="w-full border border-outline-variant/60 rounded-md px-3 py-2 font-body-md text-body-md bg-surface-container-lowest focus:border-secondary focus:ring-1 focus:ring-secondary transition-all outline-none text-on-surface" type="text" value="Healthcare Portal"/>
+</div>
+<!-- Description -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Description</label>
+<textarea class="w-full border border-outline-variant/60 rounded-md px-3 py-2 font-body-md text-body-md bg-surface-container-lowest focus:border-secondary focus:ring-1 focus:ring-secondary transition-all outline-none text-on-surface resize-none" rows="4">A comprehensive dashboard redesign for medical professionals to manage patient records efficiently.</textarea>
+</div>
+<!-- KPI/Metrics -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Key Performance Indicator (KPI)</label>
+<input class="w-full border border-outline-variant/60 rounded-md px-3 py-2 font-body-md text-body-md bg-surface-container-lowest focus:border-secondary focus:ring-1 focus:ring-secondary transition-all outline-none text-on-surface" type="text" value="+25% User Retention"/>
+</div>
+<!-- Tech Stack -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Tech Stack</label>
+<input class="w-full border border-outline-variant/60 rounded-md px-3 py-2 font-body-md text-body-md bg-surface-container-lowest focus:border-secondary focus:ring-1 focus:ring-secondary transition-all outline-none text-on-surface" type="text" value="Figma, React, Tailwind CSS"/>
+</div>
+</div>
+<div class="p-6 border-t border-outline-variant/30 bg-surface/30 flex justify-end space-x-3">
+<button class="px-4 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">Cancel</button>
+<button class="px-6 py-2 bg-secondary text-on-secondary font-label-md text-label-md rounded-lg shadow-sm hover:bg-secondary/90 hover:shadow-md transition-all">Save Changes</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>
